@@ -38,5 +38,8 @@
     "puppeteer-extra-plugin-stealth": "^2.11.2",
     "puppeteer-real-browser": "^1.4.0",
     "supertest": "^7.0.0"
+  },
+  "overrides": {
+    "rebrowser-puppeteer-core": "25.16.0"
   }
 }
